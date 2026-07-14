@@ -47,7 +47,7 @@ Dans le cadre de ce projet, nous avons simulé et bloqué plusieurs attaques ré
 
 Pour obtenir tous les détails de l'implémentation technique, les fichiers de configuration réels et les captures d'écran des tests d'attaque, vous pouvez consulter notre rapport de projet complet :
 
-👉 **[Télécharger le Rapport PDF du Projet](.\Wazuh_git.pdf)**
+👉 **[Télécharger le Rapport PDF du Projet](./Wazuh_git.pdf)**
 
 ### 🛠️ Technologies Utilisées
 * **SIEM :** Wazuh (Manager & Agents)
